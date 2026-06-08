@@ -1,0 +1,79 @@
+body{
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.main-container{
+    display: flex;
+    width: 100%;
+    height: auto;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 38px;
+    padding-inline: 10%;
+    padding-bottom: 10%;
+
+}
+
+.main-container .right-container{
+    width: 100%;
+    height: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* Creates 3 equal-width columns */
+    gap: 100px; /* Adds spacing between grid items */
+    justify-items: center; /* Centers each .content item horizontally within its grid cell */
+    align-items: start; /* Aligns each .content item to the top of its grid cell */
+ 
+}
+
+.main-container .content {
+    height: auto;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-direction: column;
+}
+
+.main-container .left-container{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.portfolio-picture{
+    width: 100%;
+    max-width: 500px;
+    aspect-ratio: 16 / 9;
+    border: none;
+    display: block;
+}
+
+.links{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@media (max-width: 768px) {
+    .main-container {
+        flex-direction: column;
+    }
+    .main-container .right-container{
+        grid-template-columns: repeat(1,1fr);
+        padding-bottom: 10%;
+        gap: 25px;
+    }
+    .main-container .left-container{
+        justify-content: center;
+        padding-top: 10%;
+    }
+
+    }

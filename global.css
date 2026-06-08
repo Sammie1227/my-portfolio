@@ -1,0 +1,222 @@
+/* Box sizing rules */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Remove default margins and paddings */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;  
+}
+
+/* Set core body defaults */
+body {
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+/* Make images easier to work with */
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+
+.head-button {
+    color: rgb(255, 255, 255);
+    background-color: #000000;
+    text-align: center;
+    width: 200px;
+    height: 50px;
+    text-decoration: none;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.title-name{
+    font-size: 52px;
+    font-weight: bolder;
+}
+.title-experience{
+  font-size: 32px;
+  font-weight: 500;
+}
+
+
+.title-subname{
+    color: #3d3d3d;
+    font-size: 32px;
+    font-weight: 100;
+}
+
+.content-text{
+    color: #3d3d3d;
+    font-size: 22px;
+    font-weight: 100;
+    text-align: left;
+
+}
+
+.experience-description{
+  font-size: 17px;
+  color: #000000;
+  font-weight: 400;
+}
+
+.experience-company{
+  color: #585858;
+  font-size: 16px;
+}
+
+.experience-position{
+  color: #000000;
+  font-size: 22px;
+  font-weight: 500;
+}
+
+#nav-placeholder{
+  width: 100%;
+  position: sticky;
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  top: 0;
+}
+
+.main-nav {
+    width: 100%;
+    height: 150px;
+    padding: 20px 0;
+    background-color: transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.nav-container {
+    display: flex;
+    gap: 40px;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #000;
+    font-weight: 500;
+    transition: opacity 0.2s;
+}
+
+.nav-link:hover {
+    opacity: 0.6;
+}
+#nav-placeholder .fa-xmark{
+  font-size: 2rem;
+}
+#nav-placeholder .close-btn{
+  width: 70px;
+  height: 70px;
+  position: absolute;
+  right: 0px;
+  top: 0px;
+  background-color: transparent;
+  border: none;
+  display: none;
+
+}
+.fa-bars{
+  font-size: 2rem;
+}
+
+.menu-btn{
+  width: 70px;
+  height: 70px;
+  position: absolute;
+  right: 0px;
+  top: 0px;
+  background-color: transparent;
+  border: none;
+  display: none;
+}
+
+@media (max-width: 768px) {
+  #nav-placeholder .close-btn
+  {
+    display: block;
+  }
+  .menu-btn{
+    display: block;
+    display: fixed;
+  }
+
+  #nav-placeholder{
+    position: fixed;
+    display: flex;
+    justify-content: flex-end;
+    z-index: 10000;
+    display: absolute ;
+    transform: translateX(100%);
+    transition: transform 0.3s ease-in-out;
+    transition: background-color 0.3s ease-in-out;
+  }
+
+  .main-nav{
+    display: flex;
+    height: 100vh;
+    align-items: flex-start;
+    justify-content: flex-end;
+    padding-right: 6%;
+    padding-top: 6%;
+    background-color:#ffffff;
+    width: 50%;
+  }
+
+  #nav-placeholder.active {
+    transform: translateX(0);
+    background-color: #00000081;
+}
+  .main-nav .nav-container{
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    font-size: 2rem;
+  }
+
+    .title-name {
+        font-size: 36px;
+    }
+
+    .title-subname {
+        font-size: 24px;
+        font-weight: 300; /* Increased from 100 for readability */
+    }
+
+    .title-experience {
+        font-size: 24px;
+    }
+
+    .content-text {
+        font-size: 18px;
+        font-weight: 300; /* Increased from 100 for readability */
+    }
+
+    .experience-position {
+        font-size: 18px;
+    }
+
+    .experience-company {
+        font-size: 14px;
+    }
+
+}

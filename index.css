@@ -1,0 +1,82 @@
+body{
+    background-color: #f4f1eb;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.main-container{
+    display: flex;
+    width: 100%;
+    height: auto;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-container .right-container{
+    width: 50%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap:30px;
+    padding-right: 5%;
+}
+
+.main-container .content {
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap:20px
+}
+
+.main-container .left-container{
+    width: 50%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Responsive Breakpoint for Tablets and Mobile */
+@media (max-width: 768px) {
+    .main-container {
+        flex-direction: column; /* Stack vertically instead of side-by-side */
+        padding: 20px;
+    }
+
+    .main-container .left-container,
+    .main-container .right-container {
+        width: 100%; /* Take full width on small screens */
+        padding-right: 0; /* Remove that large desktop padding */
+    }
+
+    .profile-picture {
+        width: 80%; /* Make the image larger on small screens */
+        margin-bottom: 20px;
+    }
+
+    .main-container .content {
+        text-align: center; /* Center text for better mobile readability */
+    }
+}
+
+.profile-picture{
+    width: 50%;
+    height: auto;
+    aspect-ratio: 1.5/2;
+    object-fit: cover;
+    border: #000000 solid 4px;
+}
+
+.links{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
